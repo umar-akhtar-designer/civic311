@@ -1,0 +1,222 @@
+{
+  "dataset": {
+    "rows": 2179,
+    "train": 1623,
+    "val": 235,
+    "test": 321,
+    "templates": 271,
+    "split": "grouped by template_id (no template crosses splits)"
+  },
+  "candidates_val": {
+    "LogisticRegression": {
+      "val_accuracy": 0.8978723404255319,
+      "val_macro_f1": 0.8917312277035186
+    },
+    "LinearSVC": {
+      "val_accuracy": 0.8893617021276595,
+      "val_macro_f1": 0.8823504520420598
+    },
+    "ComplementNB": {
+      "val_accuracy": 0.7574468085106383,
+      "val_macro_f1": 0.7423817509395542
+    },
+    "SGD(log-loss)": {
+      "val_accuracy": 0.8212765957446808,
+      "val_macro_f1": 0.8100032022036018
+    }
+  },
+  "deployed": "LogisticRegression",
+  "lr_grid": {
+    "best_C": 100,
+    "cv_macro_f1": 0.882851577837604
+  },
+  "test": {
+    "accuracy": 0.8442367601246106,
+    "macro_f1": 0.8453290900183571,
+    "weighted_f1": 0.8424543953620544,
+    "per_class": {
+      "pothole_street": {
+        "precision": 1.0,
+        "recall": 0.967741935483871,
+        "f1": 0.9836065573770492,
+        "support": 31
+      },
+      "sidewalk_hazard": {
+        "precision": 0.8387096774193549,
+        "recall": 0.8125,
+        "f1": 0.8253968253968254,
+        "support": 32
+      },
+      "streetlight": {
+        "precision": 0.7941176470588235,
+        "recall": 1.0,
+        "f1": 0.8852459016393442,
+        "support": 27
+      },
+      "tree_vegetation": {
+        "precision": 0.7575757575757576,
+        "recall": 0.7575757575757576,
+        "f1": 0.7575757575757576,
+        "support": 33
+      },
+      "graffiti": {
+        "precision": 0.875,
+        "recall": 0.8,
+        "f1": 0.835820895522388,
+        "support": 35
+      },
+      "illegal_dumping": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9642857142857143,
+        "f1": 0.8852459016393442,
+        "support": 28
+      },
+      "water_drain": {
+        "precision": 0.717948717948718,
+        "recall": 0.875,
+        "f1": 0.7887323943661971,
+        "support": 32
+      },
+      "traffic_sign": {
+        "precision": 1.0,
+        "recall": 0.7647058823529411,
+        "f1": 0.8666666666666667,
+        "support": 34
+      },
+      "park_facility": {
+        "precision": 0.6896551724137931,
+        "recall": 0.5714285714285714,
+        "f1": 0.625,
+        "support": 35
+      },
+      "abandoned_vehicle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 34
+      }
+    }
+  },
+  "urgency_test": {
+    "accuracy": 0.8317757009345794,
+    "macro_f1": 0.7915584415584416,
+    "report": {
+      "routine": {
+        "precision": 0.8607594936708861,
+        "recall": 0.9066666666666666,
+        "f1-score": 0.8831168831168831,
+        "support": 225.0
+      },
+      "urgent": {
+        "precision": 0.75,
+        "recall": 0.65625,
+        "f1-score": 0.7,
+        "support": 96.0
+      },
+      "accuracy": 0.8317757009345794,
+      "macro avg": {
+        "precision": 0.8053797468354431,
+        "recall": 0.7814583333333334,
+        "f1-score": 0.7915584415584416,
+        "support": 321.0
+      },
+      "weighted avg": {
+        "precision": 0.8276351591151072,
+        "recall": 0.8317757009345794,
+        "f1-score": 0.8283529554557592,
+        "support": 321.0
+      }
+    }
+  },
+  "abstention_curve": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy_when_answered": 0.8442367601246106
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9813084112149533,
+      "accuracy_when_answered": 0.8571428571428571
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9595015576323987,
+      "accuracy_when_answered": 0.8766233766233766
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9345794392523364,
+      "accuracy_when_answered": 0.89
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9003115264797508,
+      "accuracy_when_answered": 0.8961937716262975
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.8722741433021807,
+      "accuracy_when_answered": 0.9142857142857143
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8535825545171339,
+      "accuracy_when_answered": 0.9197080291970803
+    }
+  ],
+  "confused_pairs": [
+    {
+      "actual": "park_facility",
+      "predicted": "water_drain",
+      "count": 9
+    },
+    {
+      "actual": "traffic_sign",
+      "predicted": "tree_vegetation",
+      "count": 8
+    },
+    {
+      "actual": "tree_vegetation",
+      "predicted": "streetlight",
+      "count": 7
+    },
+    {
+      "actual": "graffiti",
+      "predicted": "park_facility",
+      "count": 7
+    },
+    {
+      "actual": "park_facility",
+      "predicted": "illegal_dumping",
+      "count": 6
+    },
+    {
+      "actual": "sidewalk_hazard",
+      "predicted": "graffiti",
+      "count": 4
+    },
+    {
+      "actual": "water_drain",
+      "predicted": "sidewalk_hazard",
+      "count": 4
+    },
+    {
+      "actual": "sidewalk_hazard",
+      "predicted": "water_drain",
+      "count": 2
+    }
+  ],
+  "labels": [
+    "pothole_street",
+    "sidewalk_hazard",
+    "streetlight",
+    "tree_vegetation",
+    "graffiti",
+    "illegal_dumping",
+    "water_drain",
+    "traffic_sign",
+    "park_facility",
+    "abandoned_vehicle"
+  ]
+}

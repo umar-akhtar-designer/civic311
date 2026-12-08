@@ -1,0 +1,11 @@
+,pothole_street,sidewalk_hazard,streetlight,tree_vegetation,graffiti,illegal_dumping,water_drain,traffic_sign,park_facility,abandoned_vehicle
+pothole_street,30,0,0,0,0,0,0,0,1,0
+sidewalk_hazard,0,26,0,0,4,0,2,0,0,0
+streetlight,0,0,27,0,0,0,0,0,0,0
+tree_vegetation,0,1,7,25,0,0,0,0,0,0
+graffiti,0,0,0,0,28,0,0,0,7,0
+illegal_dumping,0,0,0,0,0,27,0,0,1,0
+water_drain,0,4,0,0,0,0,28,0,0,0
+traffic_sign,0,0,0,8,0,0,0,26,0,0
+park_facility,0,0,0,0,0,6,9,0,20,0
+abandoned_vehicle,0,0,0,0,0,0,0,0,0,34
