@@ -4,6 +4,9 @@
 
 Built for **Artificiathon 2026** (Monta Vista AI, Cupertino).
 
+**Code:** https://github.com/umar-akhtar-designer/civic311
+**One-page report:** `submission/Civic311_Report.pdf` · **Thumbnail:** `submission/thumbnail.png` · **Video script:** `DEMO_SCRIPT.md`
+
 Millions of residents describe civic problems the way they'd tell a neighbour: *"huge pothole on De Anza, bent my rim."* Someone at the city still has to read that, decide it's Public Works - Streets, judge whether it's a safety emergency, and check whether it's a duplicate. Civic311 does that instantly with two models we trained ourselves, and it is honest about when it doesn't know.
 
 ---

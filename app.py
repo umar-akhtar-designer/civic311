@@ -57,7 +57,7 @@ EXAMPLES = [
     "Water is gushing out of a broken pipe near the Quinlan Community Center",
     "The swing at Memorial Park is broken and has a sharp edge",
     "A van with flat tires and expired tags has been parked on Stern Ave since October",
-    "Graffiti all over the utility box at Prospect and Stelling",
+    "It's dark and I don't feel safe walking here",
 ]
 
 
